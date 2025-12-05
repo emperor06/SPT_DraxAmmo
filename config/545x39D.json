@@ -1,0 +1,172 @@
+{
+  "items": [
+    {
+      "enabled": true,
+      "newId": "690540461f49ebdeadbeef02",
+      "sourceTpl": "5c0d5e4486f77478390952fe", // 7n39 (bc=0.283, bm=4.1, spd=905)
+      "parentId": "5485a8684bdc2da71d8b4567",
+      "handbookParentId": "5b47574386f77428ca22b346",
+      "handbookPriceRoubles": 666,
+      "locales": {
+        "en": {
+          "Name": "5.45x39 7N39 Drax",
+          "ShortName": "545D",
+          "Description": "There are two competitors in the standard intermediate cartridge category: the American 5.56x45 and the Russian 5.45x39. And people tend to forget the Russian caliber is better in almost every way, which this round reminds to everyone. Lighter, faster, but more importantly, much lethal wounds! Yes, it tumbles and frags a lot."
+        },
+        "fr": {
+          "Name": "5.45x39 7N39 Drax",
+          "ShortName": "545D",
+          "Description": "Il y a deux concurrents dans la catégorie des cartouches légères et rapides : l'américaine 5.56x45 et la russe 5.45x39. Et beaucoup oublient que la russe peut être dévastatrice, ce que cette balle tient à rappeler. Plus rapide, plus perforante, en un mot, plus létale. Lorsqu'elle passe les tissus, elle a de grandes chances de se fragmenter."
+        }
+      },
+      "props": {
+        "ArmorDamage": 60,
+        "BackgroundColor": "orange",
+        "BallisticCoeficient": 0.288,
+        "BulletDiameterMilimeters": 5.62,
+        "BulletMassGram": 4.2,
+        "CanRequireOnRagfair": false,
+        "CanSellOnRagfair": false,
+        "Damage": 60,
+        "DurabilityBurnModificator": 1.24,
+        "FragmentationChance": 0.40,
+        "HeatFactor": 1.38,
+        "HeavyBleedingDelta": 0.15,
+        "InitialSpeed": 915,
+        "LightBleedingDelta": 0.15,
+        "MalfFeedChance": 0.026,
+        "MalfMisfireChance": 0.151,
+        "MaxFragmentsCount": 3,
+        "MinFragmentsCount": 2,
+        "PenetrationChanceObstacle": 0.8,
+        "PenetrationDamageMod": 0.2,
+        "PenetrationPower": 60,
+        "PenetrationPowerDiviation": 1,
+        "Prefab": {
+          "path": "assets/content/items/ammo/patrons/patron_545x39_7n39.bundle",
+          "rcid": ""
+        },
+        "RarityPvE": "Superrare",
+        "RicochetChance": 0.22,
+        "StackMaxRandom": 60,
+        "StackMaxSize": 240,
+        "StackMinRandom": 20,
+        "StaminaBurnPerDamage": 0.145,
+        "Weight": 0.011,
+        "ammoAccr": 2,
+        "ammoRec": -5,
+        "casingName": "5.45x39 мм Drax"
+      },
+      "recipes": [
+        {
+          "id": "690540461f49e02badc0de01",
+          "productionTime": 2700,
+          "count": 240,
+          "requirements": [
+            { // awl
+              "templateId": "62a0a098de7ac8199358053b",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // powder blue
+              "templateId": "590c5a7286f7747884343aea",
+              "count": 1,
+              "type": "Item"
+            }
+          ]
+        },
+        {
+          "id": "690540461f49e02badc0de02",
+          "productionTime": 1800,
+          "count": 120,
+          "requirements": [
+            { // pliers
+              "templateId": "590c2b4386f77425357b6123",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // wires
+              "templateId": "5c06779c86f77426e00dd782",
+              "count": 1,
+              "type": "Item"
+            },
+            { // 5.45x39 PRS
+              "templateId": "56dff338d2720bbd668b4569",
+              "count": 120,
+              "type": "Item"
+            }
+          ]
+        },
+        {
+          "id": "690540461f49e02badc0de03",
+          "productionTime": 1800,
+          "count": 120,
+          "requirements": [
+            { // pliers
+              "templateId": "590c2b4386f77425357b6123",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // wires
+              "templateId": "5c06779c86f77426e00dd782",
+              "count": 1,
+              "type": "Item"
+            },
+            { // 5.45x39 HP
+              "templateId": "56dff216d2720bbd668b4568",
+              "count": 120,
+              "type": "Item"
+            }
+          ]
+        },
+        {
+          "id": "690540461f49e02badc0de04",
+          "productionTime": 1800,
+          "count": 120,
+          "requirements": [
+            { // pliers
+              "templateId": "590c2b4386f77425357b6123",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // wires
+              "templateId": "5c06779c86f77426e00dd782",
+              "count": 1,
+              "type": "Item"
+            },
+            { // 5.45x39 SP
+              "templateId": "56dff421d2720b5f5a8b4567",
+              "count": 120,
+              "type": "Item"
+            }
+          ]
+        },
+        {
+          "id": "690540461f49e02badc0de05",
+          "productionTime": 1800,
+          "count": 120,
+          "requirements": [
+            { // pliers
+              "templateId": "590c2b4386f77425357b6123",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // wires
+              "templateId": "5c06779c86f77426e00dd782",
+              "count": 1,
+              "type": "Item"
+            },
+            { // 5.45x39 PP
+              "templateId": "56dff2ced2720bb4668b4567",
+              "count": 120,
+              "type": "Item"
+            }
+          ]
+        }
+      ],
+      "bots": {
+        "calibers": [ "Caliber545x39" ]
+      }
+    }
+  ]
+}

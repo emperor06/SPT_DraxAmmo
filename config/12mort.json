@@ -1,0 +1,81 @@
+{
+  "items": [
+    {
+      "enabled": true,
+      "newId": "690540461f49ebdeadbeef07",
+      "sourceTpl": "5d6e6911a4b9361bd5780d52", // flechette (bc=0.257, bm=0.47, spd=320)
+      "parentId": "5485a8684bdc2da71d8b4567",
+      "handbookParentId": "5b47574386f77428ca22b346",
+      "handbookPriceRoubles": 666,
+      "locales": {
+        "en": {
+          "Name": "12/70 Drax MORT",
+          "ShortName": "MORT",
+          "Description": "10 pellets, high-energy powder: the perfect recipe for destruction, which is all this ammunition is about. Originally made to one-shot bears, it is now often use to cut down frozen trees. The name Mort comes from the old French mort which means MORT."
+        },
+        "fr": {
+          "Name": "12/70 Drax MORT",
+          "ShortName": "MORT",
+          "Description": "10 lamelles, poudre haute énergie : la recette parfaite pour la destruction, qui est ce que cette cartouche fait de mieux. Au départ inventée pour tuer les ours en un coup, elle est maintenant fréquemment utilisée pour abattre des arbres gelés. Le nom Mort vient du vieux français mort qui signifie MORT."
+        }
+      },
+      "Props": {
+        "AmmoTooltipClass": "ArmorPiercing",
+        "ArmorDamage": 48,
+        "BackgroundColor": "black",
+        "Damage": 40,
+        "DurabilityBurnModificator": 1.2,
+        "HeatFactor": 1.87,
+        "HeavyBleedingDelta": 0.30,
+        "InitialSpeed": 350,
+        "LightBleedingDelta": 0.30,
+        "MalfMisfireChance": 0.13,
+        "Name": "12x70 Картечь",
+        "PenetrationChanceObstacle": 0.4,
+        "PenetrationDamageMod": 0.08,
+        "PenetrationPower": 38,
+        "Prefab": {
+          "path": "assets/content/items/ammo/patrons/patron_12x70_slug_ftx_custom_lite.bundle",
+          "rcid": ""
+        },
+        "ProjectileCount": 10,
+        "RarityPvE": "Superrare",
+        "StackMaxRandom": 20,
+        "StackMaxSize": 200,
+        "StackMinRandom": 6,
+        "Weight": 0.08,
+        "ammoAccr": -5,
+        "ammoType": "buckshot",
+        "buckshotBullets": 10,
+        "casingName": "12x70 MORT"
+      },
+      "recipes": [
+        {
+          "id": "690540461f49e07badc0de01",
+          "productionTime": 1800,
+          "count": 100,
+          "requirements": [
+            { // pliers
+              "templateId": "590c2b4386f77425357b6123",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // powder green
+              "templateId": "5d6fc78386f77449d825f9dc",
+              "count": 1,
+              "type": "Item"
+            },
+            { // 12x70 Buckshot
+              "templateId": "560d5e524bdc2d25448b4571",
+              "count": 100,
+              "type": "Item"
+            }
+          ]
+        }
+      ],
+      "bots": {
+        "calibers": [ "Caliber12g" ]
+      }
+    }
+  ]
+}

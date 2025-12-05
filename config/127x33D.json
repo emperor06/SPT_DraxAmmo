@@ -1,0 +1,81 @@
+{
+  "items": [
+    {
+      // defAmmo is FMJ for Desert Eagle (bc=0.131, bm=19.4, spd=440)
+      "enabled": true,
+      "newId": "690540461f49ebdeadbeef0e",
+      "sourceTpl": "668fe62ac62660a5d8071446", // .50 AE FMJ
+      "parentId": "5485a8684bdc2da71d8b4567",
+      "handbookParentId": "5b47574386f77428ca22b346",
+      "handbookPriceRoubles": 300,
+      "locales": {
+        "en": {
+          "Name": ".50 AE Trou",
+          "ShortName": "TROU",
+          "Description": "Makes holes."
+        },
+        "fr": {
+          "Name": ".50 AE Trou",
+          "ShortName": "TROU",
+          "Description": "Fais des trous."
+        }
+      },
+      "props": {
+        "ArmorDamage": 55,
+        "AmmoTooltipClass": "ArmorPiercing",
+        "BackgroundColor": "violet",
+        "BallisticCoeficient": 0.141,
+        "BulletMassGram": 19,
+        "CanSellOnRagfair": false,
+        "Damage": 100,
+        "DurabilityBurnModificator": 1.4,
+        "FragmentationChance": 0.02,
+        "HeatFactor": 1.89,
+        "HeavyBleedingDelta": 0.2,
+        "InitialSpeed": 445,
+        "LightBleedingDelta": 0,
+        "MalfFeedChance": 0.01,
+        "MaxFragmentsCount": 2,
+        "MinFragmentsCount": 1,
+        "PenetrationChanceObstacle": 0.38,
+        "PenetrationDamageMod": 0.25,
+        "PenetrationPower": 48,
+        "Prefab": {
+          "path": "assets/content/items/ammo/patrons/patron_127x33_cooper.bundle",
+          "rcid": ""
+        },
+        "RarityPvE": "Superrare",
+        "RicochetChance": 0.07,
+        "StackMaxRandom": 50,
+        "StackMaxSize": 240,
+        "StackMinRandom": 10,
+        "Weight": 0.024,
+        "ammoAccr": 4,
+        "ammoRec": -2,
+        "casingName": "127x33 мм Drax"
+      },
+      "recipes": [
+        {
+          "id": "690540461f49e0ebadc0de01",
+          "productionTime": 2700,
+          "count": 240,
+          "requirements": [
+            { // files
+              "templateId": "62a0a0bb621468534a797ad5",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // powder green
+              "templateId": "5d6fc78386f77449d825f9dc",
+              "count": 1,
+              "type": "Item"
+            }
+          ]
+        }
+      ],
+      "bots": {
+        "calibers": [ "Caliber127x33" ]
+      }
+    }
+  ]
+}

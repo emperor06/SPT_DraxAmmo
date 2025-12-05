@@ -1,0 +1,149 @@
+{
+  "items": [
+    {
+      // defAmmo is M855 for M4A1, G36, Radian 1 FA  (bc=0.233, bm=4, spd=922)
+      // defAmmo is M856 for HK416; FN SCAR-L Black
+      // defAmmo is FMJ  for Adar, TX-15, AK101, AK102, Aug A1, Aug A3, DT MDR, FN SCAR-L FDE
+      "enabled": true,
+      "newId": "690540461f49ebdeadbeef01",
+      "sourceTpl": "54527ac44bdc2d36668b4567", // M855A1 (bc=0.233, bm=4, spd=945), def=M855 for M4A1, GK36, def=FMJ for Adar
+      "parentId": "5485a8684bdc2da71d8b4567",
+      "handbookParentId": "5b47574386f77428ca22b346",
+      "handbookPriceRoubles": 666,
+      "locales": {
+        "en": {
+          "Name": "5.56x45 M857 Drax",
+          "ShortName": "556D",
+          "Description": "Slightly less penetration than SSA AP (which is based on M995) with a raw power equivalent to that of M856, the M857 Drax cartridge is a successful upgrade of the famous M855A1."
+        },
+        "fr": {
+          "Name": "5.56x45 M857 Drax",
+          "ShortName": "556D",
+          "Description": "Légèrement moins pénétrante que la SSA AP (basée sur M995), la M857 Drax (basée sur M855A1) retient la puissance de la gamme M856 tout en remplaçant l'ogive par un sabot."
+        }
+      },
+      "props": {
+        "ArmorDamage": 51,
+        "BackgroundColor": "blue",
+        "BallisticCoeficient": 0.233,
+        "BulletMassGram": 4,
+        "CanSellOnRagfair": false,
+        "Damage": 64,
+        "DurabilityBurnModificator": 1.24,
+        "FragmentationChance": 0.48,
+        "HeatFactor": 1.52,
+        "HeavyBleedingDelta": 0.1,
+        "InitialSpeed": 930,
+        "LightBleedingDelta": 0.1,
+        "MaxFragmentsCount": 3,
+        "MinFragmentsCount": 2,
+        "PenetrationChanceObstacle": 0.6,
+        "PenetrationDamageMod": 0.178,
+        "PenetrationPower": 60,
+        "PenetrationPowerDiviation": 1.5,
+        "Prefab": {
+          "path": "assets/content/items/ammo/patrons/patron_556x45_ssa_ap.bundle",
+          "rcid": ""
+        },
+        "RarityPvE": "Superrare",
+        "RicochetChance": 0.36,
+        "StackMaxRandom": 60,
+        "StackMaxSize": 240,
+        "StackMinRandom": 20,
+        "StaminaBurnPerDamage": 0.152,
+        "ammoAccr": 5,
+        "ammoRec": 2,
+        "casingName": "5.56x45 мм Drax"
+      },
+      "bots": {
+        "calibers": [ "Caliber556x45NATO" ]
+      },
+      "recipes": [
+        {
+          "id": "690540461f49e01badc0de01",
+          "productionTime": 2700,
+          "count": 240,
+          "requirements": [
+            { // awl
+              "templateId": "62a0a098de7ac8199358053b",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // powder blue
+              "templateId": "590c5a7286f7747884343aea",
+              "count": 1,
+              "type": "Item"
+            }
+          ]
+        },
+        {
+          "id": "690540461f49e01badc0de02",
+          "productionTime": 1800,
+          "count": 120,
+          "requirements": [
+            { // pliers
+              "templateId": "590c2b4386f77425357b6123",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // wires
+              "templateId": "5c06779c86f77426e00dd782",
+              "count": 1,
+              "type": "Item"
+            },
+            { // 5.56 MK 255 Mod 0 RRLP
+              "templateId": "59e6918f86f7746c9f75e849",
+              "count": 120,
+              "type": "Item"
+            }
+          ]
+        },
+        {
+          "id": "690540461f49e01badc0de03",
+          "productionTime": 1800,
+          "count": 120,
+          "requirements": [
+            { // pliers
+              "templateId": "590c2b4386f77425357b6123",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // wires
+              "templateId": "5c06779c86f77426e00dd782",
+              "count": 1,
+              "type": "Item"
+            },
+            { // 5.56 HP
+              "templateId": "59e6927d86f77411da468256",
+              "count": 120,
+              "type": "Item"
+            }
+          ]
+        },
+        {
+          "id": "690540461f49e01badc0de04",
+          "productionTime": 1800,
+          "count": 120,
+          "requirements": [
+            { // pliers
+              "templateId": "590c2b4386f77425357b6123",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // wires
+              "templateId": "5c06779c86f77426e00dd782",
+              "count": 1,
+              "type": "Item"
+            },
+            { // 5.56 M855A1
+              "templateId": "54527ac44bdc2d36668b4567",
+              "count": 120,
+              "type": "Item"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

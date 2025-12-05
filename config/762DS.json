@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      // defAmmo is LPS gzh for AVT-40, SVT-40, Mosin, SV-98, PKM, PKP (bc=0.334, bm=9.6, spd=865)
+      // defAmmo is PS gzh  for SVDS,                                  (bc=0.342; bm=9.8, spd=875)
+      // defAmmo is FMJ     for MP-18
+      // defAmmo is M80     for AK-308, DVL-10, T-5000, M1A, RSASS, M60E4, M60E6     (bc=0.335, bm=9.5, spd=838)
+      "enabled": true,
+      "newId": "690540461f49ebdeadbeef04",
+      "sourceTpl": "560d61e84bdc2da74d8b4571", // SNB (bc=0.342; bm=9.8, spd=875) Using M80 (NATO) as base ballistics for sniper rifles (M1A, RSASS, etc.)
+      "parentId": "5485a8684bdc2da71d8b4567",
+      "handbookParentId": "5b47574386f77428ca22b346",
+      "handbookPriceRoubles": 1666,
+      "compatibleWith": [ "58dd3ad986f77403051cba8f" ],
+      "locales": {
+        "en": {
+          "Name": "7.62mm Drax Sniper",
+          "ShortName": "762DR",
+          "Description": "Very powerful 7.62mm AP cartridge. Fits both 7.62x51 NATO and 7.62x54R sniper rifles."
+        },
+        "fr": {
+          "Name": "7.62mm Drax Sniper",
+          "ShortName": "762DR",
+          "Description": "Cartouche AP sniper très puissante. Chambre aussi bien 7.62x51 NATO que 7.62x54R."
+        }
+      },
+      "props": {
+        "ArmorDamage": 88,
+        "BackgroundColor": "red",
+        "Caliber": "Caliber762xDRAX",
+        "BallisticCoeficient": 0.342,
+        "BulletMassGram": 9.5,
+        "CanSellOnRagfair": false,
+        "Damage": 105,
+        "DurabilityBurnModificator": 1.05,
+        "FragmentationChance": 0.2,
+        "HeatFactor": 2.1845,
+        "HeavyBleedingDelta": 0.08,
+        "InitialSpeed": 838,
+        "LightBleedingDelta": 0.08,
+        "MalfFeedChance": 0.075,
+        "MalfMisfireChance": 0.154,
+        "PenetrationChanceObstacle": 0.85,
+        "PenetrationDamageMod": 0.25,
+        "PenetrationPower": 70,
+        "Prefab": {
+          "path": "assets/content/items/ammo/patrons/patron_762x54r_7n1.bundle",
+          "rcid": ""
+        },
+        "RarityPvE": "Superrare",
+        "RicochetChance": 0.275,
+        "StackMaxRandom": 30,
+        "StackMaxSize": 240,
+        "StackMinRandom": 10,
+        "Tracer": false,
+        "TracerColor": "red",
+        "TracerDistance": 0,
+        "Weight": 0.024,
+        "ammoAccr": 10,
+        "ammoRec": 0,
+        "casingName": "7.62x54R Drax"
+      },
+      "recipes": [
+        {
+          "id": "690540461f49e04badc0de01",
+          "productionTime": 1800,
+          "count": 240,
+          "requirements": [
+            {
+              "requiredLevel": 2,
+              "type": "Area"
+            },
+            { // awl
+              "templateId": "62a0a098de7ac8199358053b",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // powder red
+              "templateId": "5d6fc87386f77449db3db94e",
+              "count": 1,
+              "type": "Item"
+            }
+          ]
+        },
+        {
+          "id": "690540461f49e04badc0de02",
+          "productionTime": 1800,
+          "count": 120,
+          "requirements": [
+            {
+              "requiredLevel": 2,
+              "type": "Area"
+            },
+            { // files
+              "templateId": "62a0a0bb621468534a797ad5",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // 7.62x54R HP BT
+              "templateId": "64b8f7c241772715af0f9c3d",
+              "count": 120,
+              "type": "Item"
+            }
+          ]
+        },
+        {
+          "id": "690540461f49e04badc0de03",
+          "productionTime": 1800,
+          "count": 120,
+          "requirements": [
+            {
+              "requiredLevel": 2,
+              "type": "Area"
+            },
+            { // files
+              "templateId": "62a0a0bb621468534a797ad5",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // 7.62x54R SP BT
+              "templateId": "64b8f7b5389d7ffd620ccba2",
+              "count": 120,
+              "type": "Item"
+            }
+          ]
+        }
+      ],
+      "bots": {
+        "calibers": [ "Caliber762x54R" ]
+      }
+    }
+  ]
+}
