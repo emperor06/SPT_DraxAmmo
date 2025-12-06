@@ -52,7 +52,7 @@
       "recipes": [
         {
           "id": "690540461f49e07badc0de01",
-          "productionTime": 1800,
+          "productionTime": 1200,
           "count": 100,
           "requirements": [
             { // pliers

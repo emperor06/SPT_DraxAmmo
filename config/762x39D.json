@@ -54,7 +54,7 @@
       "recipes": [
         {
           "id": "690540461f49e08badc0de01",
-          "productionTime": 2700,
+          "productionTime": 1200,
           "count": 240,
           "requirements": [
             { // awl
@@ -71,50 +71,6 @@
         },
         {
           "id": "690540461f49e08badc0de02",
-          "productionTime": 1800,
-          "count": 120,
-          "requirements": [
-            { // pliers
-              "templateId": "590c2b4386f77425357b6123",
-              "count": 1,
-              "type": "Tool"
-            },
-            { // metal parts
-              "templateId": "61bf7b6302b3924be92fa8c3",
-              "count": 1,
-              "type": "Item"
-            },
-            { // 7.62x39 HP
-              "templateId": "59e4d3d286f774176a36250a",
-              "count": 120,
-              "type": "Item"
-            }
-          ]
-        },
-        {
-          "id": "690540461f49e08badc0de03",
-          "productionTime": 1800,
-          "count": 120,
-          "requirements": [
-            { // pliers
-              "templateId": "590c2b4386f77425357b6123",
-              "count": 1,
-              "type": "Tool"
-            },
-            { // metal parts
-              "templateId": "61bf7b6302b3924be92fa8c3",
-              "count": 1,
-              "type": "Item"
-            },
-            { // 7.62x39 SP
-              "templateId": "64b7af734b75259c590fa895",
-              "count": 120,
-              "type": "Item"
-            }
-          ]
-        },
-        {
-          "id": "690540461f49e08badc0de04",
           "productionTime": 1800,
           "count": 120,
           "requirements": [

@@ -56,7 +56,7 @@
       "recipes": [
         {
           "id": "690540461f49e0bbadc0de01",
-          "productionTime": 2700,
+          "productionTime": 1200,
           "count": 240,
           "requirements": [
             { // files

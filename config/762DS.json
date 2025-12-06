@@ -15,12 +15,12 @@
       "locales": {
         "en": {
           "Name": "7.62mm Drax Sniper",
-          "ShortName": "762DR",
+          "ShortName": "762DS",
           "Description": "Very powerful 7.62mm AP cartridge. Fits both 7.62x51 NATO and 7.62x54R sniper rifles."
         },
         "fr": {
           "Name": "7.62mm Drax Sniper",
-          "ShortName": "762DR",
+          "ShortName": "762DS",
           "Description": "Cartouche AP sniper très puissante. Chambre aussi bien 7.62x51 NATO que 7.62x54R."
         }
       },
@@ -63,7 +63,7 @@
       "recipes": [
         {
           "id": "690540461f49e04badc0de01",
-          "productionTime": 1800,
+          "productionTime": 1200,
           "count": 240,
           "requirements": [
             {
@@ -96,29 +96,8 @@
               "count": 1,
               "type": "Tool"
             },
-            { // 7.62x54R HP BT
-              "templateId": "64b8f7c241772715af0f9c3d",
-              "count": 120,
-              "type": "Item"
-            }
-          ]
-        },
-        {
-          "id": "690540461f49e04badc0de03",
-          "productionTime": 1800,
-          "count": 120,
-          "requirements": [
-            {
-              "requiredLevel": 2,
-              "type": "Area"
-            },
-            { // files
-              "templateId": "62a0a0bb621468534a797ad5",
-              "count": 1,
-              "type": "Tool"
-            },
-            { // 7.62x54R SP BT
-              "templateId": "64b8f7b5389d7ffd620ccba2",
+            { // 7.62x54R FMJ
+              "templateId": "64b8f7968532cf95ee0a0dbf",
               "count": 120,
               "type": "Item"
             }

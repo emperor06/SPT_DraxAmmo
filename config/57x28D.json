@@ -53,7 +53,7 @@
       "recipes": [
         {
           "id": "690540461f49e05badc0de01",
-          "productionTime": 2700,
+          "productionTime": 1200,
           "count": 240,
           "requirements": [
             { // awl

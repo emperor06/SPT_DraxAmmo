@@ -54,7 +54,7 @@
       "recipes": [
         {
           "id": "690540461f49e06badc0de01",
-          "productionTime": 1350,
+          "productionTime": 1100,
           "count": 250,
           "requirements": [
             { // awl
@@ -86,28 +86,6 @@
             },
             { // 9x19 PSO gzh
               "templateId": "58864a4f2459770fcc257101",
-              "count": 150,
-              "type": "Item"
-            }
-          ]
-        },
-        {
-          "id": "690540461f49e06badc0de03",
-          "productionTime": 900,
-          "count": 150,
-          "requirements": [
-            { // pliers
-              "templateId": "590c2b4386f77425357b6123",
-              "count": 1,
-              "type": "Tool"
-            },
-            { // wires
-              "templateId": "5c06779c86f77426e00dd782",
-              "count": 1,
-              "type": "Item"
-            },
-            { // 9x19 PST gzh
-              "templateId": "56d59d3ad2720bdb418b4577",
               "count": 150,
               "type": "Item"
             }

@@ -44,7 +44,7 @@
         "RarityPvE": "Superrare",
         "RicochetChance": 0.28,
         "StackMaxRandom": 10,
-        "StackMaxSize": 120,
+        "StackMaxSize": 240,
         "StackMinRandom": 4,
         "StaminaBurnPerDamage": 0.2424,
         "Weight": 0.047,
@@ -56,8 +56,8 @@
       "recipes": [
         {
           "id": "690540461f49e09badc0de01",
-          "productionTime": 1350,
-          "count": 120,
+          "productionTime": 1200,
+          "count": 240,
           "requirements": [
             {
               "requiredLevel": 2,

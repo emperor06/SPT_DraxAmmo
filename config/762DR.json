@@ -57,7 +57,7 @@
       "recipes": [
         {
           "id": "690540461f49e03badc0de01",
-          "productionTime": 2700,
+          "productionTime": 1200,
           "count": 240,
           "requirements": [
             { // awl
@@ -74,28 +74,6 @@
         },
         {
           "id": "690540461f49e03badc0de02",
-          "productionTime": 1800,
-          "count": 120,
-          "requirements": [
-            { // files
-              "templateId": "62a0a0bb621468534a797ad5",
-              "count": 1,
-              "type": "Tool"
-            },
-            { // screw bolts
-              "templateId": "57347c5b245977448d35f6e1",
-              "count": 1,
-              "type": "Item"
-            },
-            { // 7.62x51 Ultra Nosler
-              "templateId": "5e023e88277cce2b522ff2b1",
-              "count": 120,
-              "type": "Item"
-            }
-          ]
-        },
-        {
-          "id": "690540461f49e03badc0de03",
           "productionTime": 1800,
           "count": 120,
           "requirements": [

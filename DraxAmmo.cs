@@ -22,11 +22,11 @@ namespace DraxAmmo;
  * v2.0.1: added 86.70D, tweaks on ammo based on new added ammo in the game.
  * v2.0.2: added 127x99D (50 BMG)
  * v2.0.3: added 45ACPD, 300BLKD, 68x51D, 127x33D
- * v2.0.4: (coming soon) with 23x75D, 357MD, 127x55D
+ * v2.0.4: added 23x75D, 357D, 127x55D, reduced crafting time, removed useless recipes
  */
 public record ModMetadata : AbstractModMetadata
 {
-    public const string MOD_VERSION                                    = "2.0.3";
+    public const string MOD_VERSION                                    = "2.0.4";
     public override string ModGuid                      { get; init; } = "com.draxar.draxammo";
     public override string Name                         { get; init; } = "DraxAmmo";
     public override string Author                       { get; init; } = "Drax";

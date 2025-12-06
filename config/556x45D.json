@@ -61,7 +61,7 @@
       "recipes": [
         {
           "id": "690540461f49e01badc0de01",
-          "productionTime": 2700,
+          "productionTime": 1200,
           "count": 240,
           "requirements": [
             { // awl
@@ -91,52 +91,8 @@
               "count": 1,
               "type": "Item"
             },
-            { // 5.56 MK 255 Mod 0 RRLP
-              "templateId": "59e6918f86f7746c9f75e849",
-              "count": 120,
-              "type": "Item"
-            }
-          ]
-        },
-        {
-          "id": "690540461f49e01badc0de03",
-          "productionTime": 1800,
-          "count": 120,
-          "requirements": [
-            { // pliers
-              "templateId": "590c2b4386f77425357b6123",
-              "count": 1,
-              "type": "Tool"
-            },
-            { // wires
-              "templateId": "5c06779c86f77426e00dd782",
-              "count": 1,
-              "type": "Item"
-            },
-            { // 5.56 HP
-              "templateId": "59e6927d86f77411da468256",
-              "count": 120,
-              "type": "Item"
-            }
-          ]
-        },
-        {
-          "id": "690540461f49e01badc0de04",
-          "productionTime": 1800,
-          "count": 120,
-          "requirements": [
-            { // pliers
-              "templateId": "590c2b4386f77425357b6123",
-              "count": 1,
-              "type": "Tool"
-            },
-            { // wires
-              "templateId": "5c06779c86f77426e00dd782",
-              "count": 1,
-              "type": "Item"
-            },
-            { // 5.56 M855A1
-              "templateId": "54527ac44bdc2d36668b4567",
+            { // 5.56 M855
+              "templateId": "54527a984bdc2d4e668b4567",
               "count": 120,
               "type": "Item"
             }

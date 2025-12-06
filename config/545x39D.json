@@ -60,7 +60,7 @@
       "recipes": [
         {
           "id": "690540461f49e02badc0de01",
-          "productionTime": 2700,
+          "productionTime": 1200,
           "count": 240,
           "requirements": [
             { // awl
@@ -90,74 +90,8 @@
               "count": 1,
               "type": "Item"
             },
-            { // 5.45x39 PRS
-              "templateId": "56dff338d2720bbd668b4569",
-              "count": 120,
-              "type": "Item"
-            }
-          ]
-        },
-        {
-          "id": "690540461f49e02badc0de03",
-          "productionTime": 1800,
-          "count": 120,
-          "requirements": [
-            { // pliers
-              "templateId": "590c2b4386f77425357b6123",
-              "count": 1,
-              "type": "Tool"
-            },
-            { // wires
-              "templateId": "5c06779c86f77426e00dd782",
-              "count": 1,
-              "type": "Item"
-            },
-            { // 5.45x39 HP
-              "templateId": "56dff216d2720bbd668b4568",
-              "count": 120,
-              "type": "Item"
-            }
-          ]
-        },
-        {
-          "id": "690540461f49e02badc0de04",
-          "productionTime": 1800,
-          "count": 120,
-          "requirements": [
-            { // pliers
-              "templateId": "590c2b4386f77425357b6123",
-              "count": 1,
-              "type": "Tool"
-            },
-            { // wires
-              "templateId": "5c06779c86f77426e00dd782",
-              "count": 1,
-              "type": "Item"
-            },
-            { // 5.45x39 SP
-              "templateId": "56dff421d2720b5f5a8b4567",
-              "count": 120,
-              "type": "Item"
-            }
-          ]
-        },
-        {
-          "id": "690540461f49e02badc0de05",
-          "productionTime": 1800,
-          "count": 120,
-          "requirements": [
-            { // pliers
-              "templateId": "590c2b4386f77425357b6123",
-              "count": 1,
-              "type": "Tool"
-            },
-            { // wires
-              "templateId": "5c06779c86f77426e00dd782",
-              "count": 1,
-              "type": "Item"
-            },
-            { // 5.45x39 PP
-              "templateId": "56dff2ced2720bb4668b4567",
+            { // 5.45x39 PS
+              "templateId": "56dff3afd2720bba668b4567",
               "count": 120,
               "type": "Item"
             }

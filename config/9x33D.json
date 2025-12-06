@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "enabled": true,
+      "newId": "690540461f49ebdeadbeef10",
+      "sourceTpl": "62330c18744e5e31df12f516", // .357 JHP
+      "parentId": "5485a8684bdc2da71d8b4567",
+      "handbookParentId": "5b47574386f77428ca22b346",
+      "handbookPriceRoubles": 357,
+      "locales": {
+        "en": {
+          "Name": ".357 Saeba",
+          "ShortName": "357D",
+          "Description": "The caliber popularized by Saeba Ryo, accurate and deadly even in the wrong hands."
+        },
+        "fr": {
+          "Name": ".357 Saeba",
+          "ShortName": "357D",
+          "Description": "Le calibre popularisé par Nicky Larson. Précis et léthal même entre de mauvaises mains."
+        }
+      },
+      "props": {
+        "ArmorDamage": 45,
+        "BackgroundColor": "orange",
+        "Caliber": "Caliber9x33R",
+        "CanSellOnRagfair": false,
+        "Damage": 100,
+        "DurabilityBurnModificator": 1.15,
+        "FragmentationChance": 0.65,
+        "HeatFactor": 1.13,
+        "InitialSpeed": 440,
+        "LightBleedingDelta": 0.25,
+        "MalfFeedChance": 0.01,
+        "MalfMisfireChance": 0.5,
+        "PenetrationChanceObstacle": 0.38,
+        "PenetrationDamageMod": 0.2,
+        "PenetrationPower": 38,
+        "Prefab": {
+          "path": "assets/content/items/ammo/patrons/patron_9x33r_sp.bundle",
+          "rcid": ""
+        },
+        "RarityPvE": "Superrare",
+        "RicochetChance": 0.055,
+        "StackMaxRandom": 40,
+        "StackMaxSize": 250,
+        "StackMinRandom": 20,
+        "StaminaBurnPerDamage": 0.1373,
+        "ammoAccr": 20,
+        "ammoRec": -10,
+        "casingName": ".357 JHP"
+      },
+      "recipes": [
+        {
+          "id": "690540461f49e10badc0de01",
+          "productionTime": 1100,
+          "count": 250,
+          "requirements": [
+            { // awl
+              "templateId": "62a0a098de7ac8199358053b",
+              "count": 1,
+              "type": "Tool"
+            },
+            { // powder blue
+              "templateId": "590c5a7286f7747884343aea",
+              "count": 1,
+              "type": "Item"
+            }
+          ]
+        }
+      ],
+      "bots": {
+        "calibers": [ "Caliber9x33R" ]
+      }
+    }
+  ]
+}
