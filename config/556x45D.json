@@ -26,6 +26,7 @@
         "ArmorDamage": 51,
         "BackgroundColor": "blue",
         "BallisticCoeficient": 0.233,
+        "BulletDiameterMilimeters": 5.7,
         "BulletMassGram": 4,
         "CanSellOnRagfair": false,
         "Damage": 64,
@@ -39,7 +40,7 @@
         "MinFragmentsCount": 2,
         "PenetrationChanceObstacle": 0.6,
         "PenetrationDamageMod": 0.178,
-        "PenetrationPower": 60,
+        "PenetrationPower": 57,
         "PenetrationPowerDiviation": 1.5,
         "Prefab": {
           "path": "assets/content/items/ammo/patrons/patron_556x45_ssa_ap.bundle",

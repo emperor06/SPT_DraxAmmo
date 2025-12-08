@@ -29,6 +29,7 @@
         "BackgroundColor": "red",
         "Caliber": "Caliber762xDRAX",
         "BallisticCoeficient": 0.342,
+        "BulletDiameterMilimeters": 7.85,
         "BulletMassGram": 9.5,
         "CanSellOnRagfair": false,
         "Damage": 105,
@@ -42,7 +43,7 @@
         "MalfMisfireChance": 0.154,
         "PenetrationChanceObstacle": 0.85,
         "PenetrationDamageMod": 0.25,
-        "PenetrationPower": 70,
+        "PenetrationPower": 71,
         "Prefab": {
           "path": "assets/content/items/ammo/patrons/patron_762x54r_7n1.bundle",
           "rcid": ""
@@ -52,9 +53,9 @@
         "StackMaxRandom": 30,
         "StackMaxSize": 240,
         "StackMinRandom": 10,
-        "Tracer": false,
+        "Tracer": true,
         "TracerColor": "red",
-        "TracerDistance": 0,
+        "TracerDistance": 0.75,
         "Weight": 0.024,
         "ammoAccr": 10,
         "ammoRec": 0,

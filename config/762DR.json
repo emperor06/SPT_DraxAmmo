@@ -24,6 +24,7 @@
       },
       "props": {
         "ArmorDamage": 85,
+        "AmmoTooltipClass": "ArmorPiercing",
         "BackgroundColor": "green",
         "BallisticCoeficient": 0.402,
         "BulletMassGram": 9.4,
@@ -38,7 +39,7 @@
         "LightBleedingDelta": 0.15,
         "PenetrationChanceObstacle": 0.93,
         "PenetrationDamageMod": 0.31,
-        "PenetrationPower": 62,
+        "PenetrationPower": 67,
         "Prefab": {
           "path": "assets/content/items/ammo/patrons/patron_762x51_m993.bundle",
           "rcid": ""
@@ -50,7 +51,7 @@
         "StackMinRandom": 10,
         "StaminaBurnPerDamage": 0.144,
         "Weight": 0.023,
-        "ammoAccr": 0,
+        "ammoAccr": 2,
         "ammoRec": 1,
         "casingName": "7.62x51 мм Drax"
       },

@@ -27,7 +27,7 @@
         "BulletMassGram": 4.2,
         "CanRequireOnRagfair": false,
         "CanSellOnRagfair": false,
-        "Damage": 60,
+        "Damage": 62,
         "DurabilityBurnModificator": 1.24,
         "FragmentationChance": 0.40,
         "HeatFactor": 1.38,

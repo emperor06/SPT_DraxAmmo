@@ -26,7 +26,7 @@ namespace DraxAmmo;
  */
 public record ModMetadata : AbstractModMetadata
 {
-    public const string MOD_VERSION                                    = "2.0.4";
+    public const string MOD_VERSION                                    = "2.0.5";
     public override string ModGuid                      { get; init; } = "com.draxar.draxammo";
     public override string Name                         { get; init; } = "DraxAmmo";
     public override string Author                       { get; init; } = "Drax";
